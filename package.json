@@ -1,5 +1,5 @@
 {
-  "name": "event-kit",
+  "name": "@pulsar-edit/event-kit",
   "version": "2.5.3",
   "description": "Simple library for implementing and consuming evented APIs",
   "main": "./dist/event-kit",
@@ -11,10 +11,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/atom/event-kit.git"
+    "url": "https://github.com/pulsar-edit/event-kit.git"
   },
   "bugs": {
-    "url": "https://github.com/atom/event-kit/issues"
+    "url": "https://github.com/pulsar-edit/event-kit/issues"
   },
   "license": "MIT",
   "devDependencies": {
