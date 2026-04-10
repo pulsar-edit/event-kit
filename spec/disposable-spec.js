@@ -1,4 +1,4 @@
-const Disposable = require("../dist/disposable")
+const { Disposable } = require("../lib/event-kit.js");
 
 describe("Disposable", function() {
   it("does not try to execute disposalAction when it is not a function", function() {
