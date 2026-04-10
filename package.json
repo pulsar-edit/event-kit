@@ -2,7 +2,7 @@
   "name": "event-kit",
   "version": "2.5.3",
   "description": "Simple library for implementing and consuming evented APIs",
-  "main": "./dist/event-kit",
+  "main": "./lib/event-kit.js",
   "scripts": {
     "build": "cross-env BABEL_KEEP_MODULES=false babel lib --out-dir dist --delete-dir-on-start",
     "docs": "joanna-tello -o api.json package.json lib",
