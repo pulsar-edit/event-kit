@@ -1,5 +1,4 @@
-const CompositeDisposable = require("../dist/composite-disposable")
-const Disposable = require("../dist/disposable")
+const { CompositeDisposable, Disposable } = require("../lib/event-kit.js");
 
 describe("CompositeDisposable", function() {
   let disposable1, disposable2, disposable3

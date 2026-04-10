@@ -1,4 +1,4 @@
-const Emitter = require("../dist/emitter")
+const { Emitter } = require("../lib/event-kit.js");
 
 describe("Emitter", function() {
   it("invokes the observer when the named event is emitted until disposed", function() {
